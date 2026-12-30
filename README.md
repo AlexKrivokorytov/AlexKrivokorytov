@@ -8,4 +8,4 @@
 
 ### 🕯️ About Me  
 🖤 3rd-year student at Zaporizhzhia University  
-🌘 Beginner developer, still learning the craft  
+🌘 Веб- и бэкенд-разработка: Python, TypeScript (React, Next.js), Java, Kotlin, Rust  
